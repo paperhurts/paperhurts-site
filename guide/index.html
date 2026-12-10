@@ -295,7 +295,9 @@ you've tried to open it once.)</li>
 (twice; a short phrase of a few words is easy to remember and works
 well), then type the <strong>invite code</strong> the person who invited you gave
 you. Each code works once. Tick <strong>I’m 18 or older</strong>, then tap
-<strong>Register</strong>.</li>
+<strong>Register</strong>.
+Tap <strong>Show</strong> in a password field to see what you typed (<strong>Hide</strong> covers
+it again). Every password field in Reader has one.</li>
 </ol>
 <p>You land on the <strong>Tonight</strong> screen, signed in. If the app ever asks you to
 sign in again, use the same email and password. (<strong>Logout</strong> is at the top of
@@ -316,6 +318,29 @@ password</strong>. Your other devices stay signed in. If you made an
 <a href="#api-tokens-safari-only">API token</a> for a Shortcut, it keeps working too.</p>
 <p>If your account is older than the 12-character rule, your old password
 still works until you change it.</p>
+<h3 id="signing-out-your-other-devices"><a class="anchor" href="#signing-out-your-other-devices" aria-hidden="true" tabindex="-1">#</a>Signing out your other devices</h3>
+<p>Lost a phone, or signed in on someone else's computer? Tap <strong>Account</strong> at
+the top of the <strong>Library</strong> tab, then <strong>Sign out everywhere else…</strong>. Type
+your password and tap <strong>Sign out other devices</strong>.</p>
+<p>Every other phone, tablet and browser signed in to your account is signed
+out the next time it's used, and its sign-in screen says <strong>You were signed
+out from another device. Sign in again to keep reading.</strong> The device you
+tapped it on stays signed in. If you made an
+<a href="#api-tokens-safari-only">API token</a> for a Shortcut, it keeps working;
+revoke it under <strong>API Tokens</strong> if you need to.</p>
+<h3 id="staying-signed-in"><a class="anchor" href="#staying-signed-in" aria-hidden="true" tabindex="-1">#</a>Staying signed in</h3>
+<p>Reader keeps you signed in while you use it, for up to 90 days. Open it at
+least every five days and you won't have to sign in again until then.</p>
+<p>After 90 days, Reader asks for your password again, however often you've
+used it. The sign-in screen says <strong>You’ve been signed in for 90 days. Sign
+in again to keep reading.</strong></p>
+<p>If you go more than five days without opening it, your sign-in can run out
+sooner (after a week at the latest), and the sign-in screen says <strong>Your
+sign-in ran out. Sign in again.</strong></p>
+<p>Either way, where you were reading isn't lost: if Reader couldn't save
+your place, the screen also says it's kept on this device, and it's saved as
+soon as you sign in. If you read further on another device in the meantime,
+that place is kept instead.</p>
 <h3 id="forgot-your-password"><a class="anchor" href="#forgot-your-password" aria-hidden="true" tabindex="-1">#</a>Forgot your password?</h3>
 <p>On the sign-in screen, tap <strong>Forgot your password?</strong>, type your email and
 tap <strong>Send reset link</strong>. If an account uses that email, a link arrives by
@@ -549,7 +574,8 @@ already have, and your place is kept.</li>
 <h3 id="the-story-page"><a class="anchor" href="#the-story-page" aria-hidden="true" tabindex="-1">#</a>The story page</h3>
 <figure><img src="images/story-page.png" alt="A story page with Resume, Listen and Save Offline buttons, and the Marks list of bookmarks and highlights." width="390" height="844" loading="lazy" decoding="async"><figcaption>A story page with Resume, Listen and Save Offline buttons, and the Marks list of bookmarks and highlights.</figcaption></figure>
 <p>Tap any story's title to open its page: reading progress, the full summary,
-all tags, and dates.</p>
+all tags, and dates. A book you added as an EPUB file shows its cover here
+too, when the file has one.</p>
 <ul>
 <li><strong>Resume</strong> / <strong>Read</strong> — open it in the reader.</li>
 <li><strong>Listen</strong> — open it and start reading aloud.</li>
@@ -560,8 +586,10 @@ uploaded files; for an AO3 story, use it in the iPhone app). On an
 incomplete story this button is <strong>Fetch the rest</strong>.</li>
 <li><strong>Part 2 of …</strong> (only for stories in a series) — opens the series page.</li>
 <li><strong>More</strong> — less common actions: <strong>Share link</strong>, <strong>Export EPUB</strong>,
-<strong>Clear Progress</strong>, <strong>Delete</strong>, and for uploaded files <strong>Rename</strong>,
-<strong>Mark Complete</strong> and <strong>Series…</strong> (see <a href="#series">Series</a>).</li>
+<strong>Clear Progress</strong>, <strong>Delete</strong>, and for uploaded files <strong>Edit title &amp;
+author</strong>, <strong>Mark Complete</strong> and <strong>Series…</strong> (see <a href="#series">Series</a>).
+Edit title &amp; author opens two boxes; change either and tap <strong>Save</strong>.
+A PDF book's reader text takes the same title and author.</li>
 </ul>
 <p><strong>Share link</strong> sends the story's web address to someone: in the iPhone app
 it opens the share sheet, and in a browser it copies the address (&quot;Link
@@ -592,6 +620,10 @@ a <strong>Read</strong> / <strong>Resume</strong> button for each. Tap a part's 
 page. At the end of a part, the reader offers the next one: <strong>Read Part 3</strong>
 opens it, and <strong>Open the series</strong> shows up when the next part isn't in your
 library yet or this was the last one.</p>
+<p>If you're listening when a part ends, the voice reads on into the next part
+by itself, as long as that part is in your library. A part you're halfway
+through carries on from your place, and one you've already finished starts
+again from the top. The sleep timer keeps counting across parts.</p>
 <p>Stories you uploaded can be a series too: on a story's page, <strong>More</strong> →
 <strong>Series…</strong>, type the series name (the ones you already have are offered)
 and, if you like, its part. A chapter's <code>Series:</code> and <code>Part:</code> lines do the
@@ -710,15 +742,60 @@ you look up. This needs an internet connection. On iPhone, the menu's own
 <h3 id="books-and-manga"><a class="anchor" href="#books-and-manga" aria-hidden="true" tabindex="-1">#</a>Books and manga</h3>
 <p>PDFs and comics (CBZ) open in a page-by-page reader instead:</p>
 <ul>
-<li>Switch between <strong>vertical scrolling</strong> and <strong>one page at a time</strong>.</li>
-<li>In one-page mode, swipe or tap the sides to turn pages, and pinch or
+<li>
+<p>Switch between <strong>vertical scrolling</strong> and <strong>one page at a time</strong>.</p>
+</li>
+<li>
+<p>In one-page mode, swipe or tap the sides to turn pages, and pinch or
 double-tap to zoom. Comics read <strong>right to left</strong> by default; there's a
-button to change the direction.</li>
-<li>Tap the play button to hear the page read aloud. If a scanned PDF has no
+button to change the direction.</p>
+</li>
+<li>
+<p>If a book's white pages are too bright, tap <strong>◐</strong> at the top: the pages
+turn dark with light text. Tap it again to see them as printed. The app
+remembers this for each book, so your comics stay as drawn. Pictures on
+a dark page look inverted.</p>
+</li>
+<li>
+<p>Tap the play button to hear the page read aloud. If a scanned PDF has no
 text to read, open its page, tap <strong>More → Recognize Text</strong>, and wait —
 after that, read-aloud and search work. One of your books is recognized
 at a time: if another is already going, this one waits its turn, and the
-button says so (&quot;Waiting for your other book to finish&quot;).</li>
+button says so (&quot;Waiting for your other book to finish&quot;).</p>
+</li>
+<li>
+<p>If the print in a PDF is too small to read on your phone, open the
+book's page and tap <strong>More → Convert to reader story</strong>. The app makes
+reader text from the book, so you can read it at your own font size and
+theme and listen to it like any other story. The button is there for
+books that have text. For a scan, use <strong>Recognize Text</strong> first.</p>
+<ul>
+<li>It is still one book in your library. Its page then has two rows:
+<strong>Text</strong> (Read and Listen) and <strong>Pages</strong> (Read). On Tonight and in
+the library, Read opens whichever you opened last, and Listen always
+uses the text.</li>
+<li>Each keeps its own place. Bookmarks and highlights belong to the
+text.</li>
+<li>The text has no pictures: those stay in the pages.</li>
+<li>Chapters follow the book's sections when they divide it up, then
+headings in the text (&quot;Chapter 12&quot;, &quot;Prologue&quot;, or a name in capitals
+on a line of its own), and otherwise every 20 pages. A section longer
+than 40 pages (one book of several in the same file, say) is split
+the same way inside itself, and its chapters keep its name in front:
+&quot;Book Two · Chapter 1&quot;. So is a chapter longer than 40 pages:
+&quot;Chapter 3 · Pages 131–150&quot;.</li>
+<li>In a scanned book, a heading the scan misread (&quot;Cnapter 1&quot;) is still
+found, and printed page numbers in the middle of a page are taken
+out.</li>
+<li>The app rebuilds paragraphs from the printed lines. Pages with two
+columns, tables or footnotes can come out jumbled; the book is the
+faithful copy.</li>
+<li><strong>More → Rebuild reader text</strong> makes the text again from the pages,
+for example after Recognize Text. Your place, bookmarks and
+highlights in the text are lost; the pages are not touched.</li>
+<li>Deleting the book deletes its pages and its text together.</li>
+</ul>
+</li>
 </ul>
 <h2 id="listening"><a class="anchor" href="#listening" aria-hidden="true" tabindex="-1">#</a>Listening</h2>
 <p>Reader can read any story out loud while you drive, cook, or fall asleep.</p>
@@ -743,8 +820,8 @@ previous paragraph, <strong>Play/Pause</strong>, <strong>Stop</strong>, next par
 chapter.</li>
 <li><strong>Speed</strong> — the slider or the <strong>Slow / 1x / 1.5x / 2x</strong> buttons.</li>
 <li><strong>Voice</strong> — pick from the voices on your phone.</li>
-<li><strong>Auto</strong> — keep going paragraph after paragraph (untick it to hear one
-paragraph at a time).</li>
+<li><strong>Auto</strong> — keep going paragraph after paragraph, and into the next part
+of a series (untick it to hear one paragraph at a time).</li>
 <li><strong>Pronounce</strong> — teach the voice how to say names it gets wrong: type the
 word and what it <strong>sounds like</strong> (e.g. &quot;Jaime&quot; → &quot;Jay-mee&quot;). Entries can
 apply to every story (<strong>Global</strong>) or just <strong>This story</strong>.</li>
@@ -759,8 +836,10 @@ for dinner and your minutes wait for you. <strong>Cancel</strong> stops the time
 <p><strong>Auto 🌙</strong> (on by default) sets the timer for you at night: if you start
 listening between 10 pm and 5 am — or you're still listening when 10 pm comes
 around — it starts a timer using the length you picked last time (45 minutes
-if you've never set one). A message pops up with a <strong>Cancel</strong> button in case
-you want to keep going. Tap <strong>Auto 🌙</strong> to turn this off.</p>
+if you've never set one). A message pops up to tell you. To keep listening
+that night, tap <strong>Cancel</strong> in the <strong>Sleep</strong> row, or tap the sleep chip until
+it says &quot;off&quot;: the timer then stays off until you stop. Tap <strong>Auto 🌙</strong> to
+turn the automatic timer off altogether.</p>
 <h3 id="lock-screen-carplay-and-headphones"><a class="anchor" href="#lock-screen-carplay-and-headphones" aria-hidden="true" tabindex="-1">#</a>Lock screen, CarPlay and headphones</h3>
 <p>In the iPhone app, narration keeps playing with the screen locked. The lock
 screen and Control Center show the story's title with play/pause, and the
